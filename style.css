@@ -123,6 +123,12 @@ em { font-style: italic; }
     margin: 0 0 14px 0;
 }
 
+.intro .tagline {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #333;
+}
+
 .intro .links {
     margin-top: 18px;
     font-size: 15px;
